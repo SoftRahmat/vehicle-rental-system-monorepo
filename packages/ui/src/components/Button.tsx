@@ -3,7 +3,7 @@ import React, { ButtonHTMLAttributes } from 'react';
 type Props = ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'ghost' };
 
 const VARIANT: Record<string, string> = {
-  primary: 'btn btn-primary',
+  primary: 'btn btn-neutral',
   ghost: 'btn btn-ghost'
 };
 

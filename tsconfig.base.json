@@ -26,7 +26,8 @@
       "@vehiclerental/types": [
         "packages/types/src"
       ]
-    }
+    },
+    "types": ["node", "react", "react-dom"]
   },
   "exclude": [
     "node_modules",

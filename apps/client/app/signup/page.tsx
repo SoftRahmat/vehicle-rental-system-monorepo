@@ -200,7 +200,7 @@ export default function SignupPage() {
             <button
               type="button"
               className="btn btn-ghost"
-              onClick={() => router.push('/login')}
+              onClick={() => router.push('/sigin')}
               aria-label="Go to login"
             >
               Already have an account?
