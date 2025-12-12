@@ -1,0 +1,8 @@
+{
+  "name": "@vehiclerental/api",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "dependencies": {
+    "ky": "^0.13.0"
+  }
+}
